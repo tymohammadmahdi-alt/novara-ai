@@ -1,0 +1,40 @@
+:root{--bg:#090909;--panel:#131313;--panel2:#1b1a17;--gold:#d8b66c;--text:#f4f0e8;--muted:#96928a;--line:#2a2823}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+.shell{min-height:100vh;display:flex}
+.sidebar{width:260px;background:#0d0d0d;border-left:1px solid var(--line);padding:25px 18px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 30px}
+.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:25px}
+.brand strong{display:block;color:var(--gold);letter-spacing:3px;font-size:18px}
+.brand small{display:block;color:#8c877d;font-size:8px;letter-spacing:1.5px;margin-top:4px}
+.new-chat{border:1px solid #55472b;color:var(--gold);background:#17140e;border-radius:12px;padding:13px;text-align:right;font:inherit;cursor:pointer}
+.side-label{font-size:11px;color:#777;margin:32px 8px 12px}
+.side-note{font-size:12px;line-height:2;color:#aaa;padding:0 8px}
+.side-bottom{margin-top:auto;color:#68645d;font-size:11px;padding:12px 8px}
+.main{min-height:100vh;flex:1;display:flex;flex-direction:column;max-width:1200px;margin:auto;width:100%;padding:0 34px 18px}
+.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.status{color:#aaa;font-size:12px}.status i{display:inline-block;width:7px;height:7px;background:#72b78b;border-radius:50%;margin-left:7px}
+.menu-btn,.mobile-brand{display:none}
+.welcome{width:min(720px,100%);margin:auto;text-align:center;padding:35px 0}
+.orb{width:72px;height:72px;margin:0 auto 25px;border:1px solid #9c7d42;border-radius:24px;display:grid;place-items:center;color:var(--gold);font:40px Georgia,serif;box-shadow:0 0 55px #b58b3b20}
+.eyebrow{font-size:10px;letter-spacing:3px;color:#93815a}
+h1{font-size:clamp(25px,4vw,39px);font-weight:500;margin:15px 0}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{color:#a7a29a;font-size:14px}
+.suggestions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:38px}
+.suggestions button{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px 12px;color:#ddd;font:12px Tahoma;cursor:pointer;text-align:right}
+.suggestions span{color:var(--gold);float:left}
+.chat{width:min(780px,100%);margin:25px auto 15px;flex:1;overflow-y:auto;max-height:calc(100vh - 190px);padding:5px 0 20px}
+.message{display:flex;margin:16px 0;gap:12px;align-items:flex-start}
+.avatar{flex:0 0 30px;height:30px;border:1px solid #80683c;border-radius:10px;color:var(--gold);display:grid;place-items:center;font:17px Georgia,serif}
+.bubble{white-space:pre-wrap;line-height:2;font-size:14px;max-width:calc(100% - 45px)}
+.user{justify-content:flex-start}.user .bubble{background:#211d15;border:1px solid #40351f;padding:10px 15px;border-radius:15px}
+.assistant .bubble{padding:4px 0}
+.composer{width:min(780px,100%);margin:0 auto;display:flex;align-items:flex-end;gap:10px;background:#171717;border:1px solid #383329;border-radius:18px;padding:10px 12px;box-shadow:0 12px 45px #0008}
+textarea{flex:1;resize:none;max-height:150px;min-height:35px;background:transparent;border:0;outline:0;color:var(--text);font:14px/1.8 Tahoma;padding:5px}
+textarea::placeholder{color:#777}
+#send{width:38px;height:38px;border:0;border-radius:12px;background:var(--gold);color:#17130a;font-size:24px;cursor:pointer}
+#send:disabled{opacity:.5;cursor:wait}
+.disclaimer{text-align:center;color:#68645d;font-size:10px;margin:10px 0 0}
+.hidden{display:none!important}
+@media(max-width:700px){.sidebar{display:none;position:fixed;z-index:5;inset:0 auto 0 0;width:270px;box-shadow:0 0 0 100vw #0009}.sidebar.open{display:flex}.main{padding:0 14px 14px}.topbar{height:62px}.menu-btn{display:block;background:none;border:0;color:var(--gold);font-size:20px}.mobile-brand{display:block;color:var(--gold);letter-spacing:2px;font-weight:bold}.mobile-brand span{color:#eee}.status{font-size:10px}.suggestions{grid-template-columns:1fr}.welcome{padding:30px 0}.suggestions button{padding:13px}.chat{max-height:calc(100vh - 160px)}}

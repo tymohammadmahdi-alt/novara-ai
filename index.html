@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>NOVARA AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="mark">N</div><div><strong>NOVARA</strong><small>ARTIFICIAL INTELLIGENCE</small></div></div>
+      <button id="newChat" class="new-chat">＋ گفت‌وگوی جدید</button>
+      <div class="side-label">دستیار هوشمند</div>
+      <div class="side-note">از NOVARA برای نوشتن، یادگیری، ایده‌پردازی و حل مسئله کمک بگیر.</div>
+      <div class="side-bottom">نسخه وب · در حال توسعه</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" aria-label="باز کردن منو">☰</button>
+        <div class="mobile-brand">NOVARA <span>AI</span></div>
+        <div class="status"><i></i> دستیار هوشمند</div>
+      </header>
+
+      <section id="welcome" class="welcome">
+        <div class="orb">N</div>
+        <p class="eyebrow">YOUR INTELLIGENT COMPANION</p>
+        <h1>سلام، من <em>NOVARA</em> هستم.</h1>
+        <p class="sub">امروز چه چیزی را با هم کشف کنیم؟</p>
+        <div class="suggestions">
+          <button data-prompt="برای یادگیری زبان انگلیسی یک برنامه ساده پیشنهاد بده.">یادگیری زبان <span>↗</span></button>
+          <button data-prompt="برای یک کسب‌وکار کوچک چند ایده خلاقانه بده.">ایده‌پردازی <span>↗</span></button>
+          <button data-prompt="هوش مصنوعی را ساده و مرحله‌به‌مرحله توضیح بده.">یادگیری هوش مصنوعی <span>↗</span></button>
+        </div>
+      </section>
+
+      <section id="chat" class="chat hidden" aria-live="polite"></section>
+
+      <form id="composer" class="composer">
+        <textarea id="prompt" rows="1" placeholder="پیامت را برای NOVARA بنویس..." aria-label="پیام"></textarea>
+        <button id="send" type="submit" aria-label="ارسال پیام">↑</button>
+      </form>
+      <p class="disclaimer">NOVARA ممکن است اشتباه کند؛ اطلاعات مهم را بررسی کن.</p>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
